@@ -1,3 +1,5 @@
+> **This project has moved.** [Open the live demo](https://abdurrah0006.github.io/clocks-collection/countdown-timer/) or [browse the maintained source](https://github.com/abdurrah0006/clocks-collection/tree/main/countdown-timer). This archive preserves the original history.
+
 # Minimalist Countdown Timer
 
 A browser-based countdown timer built with **HTML, CSS, and vanilla JavaScript**. Set a duration in hours, minutes, and seconds, then start, pause, or reset the countdown.
